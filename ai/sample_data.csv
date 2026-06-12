@@ -1,0 +1,11 @@
+vehicle_type,location,demand_level,price_per_day
+SUV,Airport,High,189.16
+Scooter,Suburbs,Medium,13.3
+Car,Downtown,High,85.84
+SUV,Downtown,High,150.62
+SUV,Downtown,Low,86.93
+Scooter,Downtown,Low,15.04
+Car,Beachfront,High,89.66
+Car,Downtown,Low,49.98
+SUV,Beachfront,Medium,116.65
+Bike,Beachfront,Medium,30.99
